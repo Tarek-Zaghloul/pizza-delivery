@@ -1,0 +1,219 @@
+{
+  "users": [
+    {
+      "name": "Development Admin",
+      "email": "admin@pizza.local",
+      "password": "CHANGE_THIS_PASSWORD",
+      "role": "admin",
+      "emailVerified": true,
+      "note": "Replace the password with a bcrypt hash before using in production."
+    }
+  ],
+  "pizzas": [
+    {
+      "name": "Margherita",
+      "description": "Classic tomato sauce, mozzarella and fresh basil.",
+      "image": "/images/margherita.jpg",
+      "basePrice": 8.99,
+      "available": true
+    },
+    {
+      "name": "Pepperoni",
+      "description": "Tomato sauce, mozzarella and pepperoni.",
+      "image": "/images/pepperoni.jpg",
+      "basePrice": 10.99,
+      "available": true
+    },
+    {
+      "name": "Veggie Supreme",
+      "description": "Mozzarella with a selection of fresh vegetables.",
+      "image": "/images/veggie-supreme.jpg",
+      "basePrice": 11.99,
+      "available": true
+    },
+    {
+      "name": "BBQ Chicken",
+      "description": "BBQ sauce, mozzarella and chicken.",
+      "image": "/images/bbq-chicken.jpg",
+      "basePrice": 12.99,
+      "available": true
+    },
+    {
+      "name": "Four Cheese",
+      "description": "A rich combination of four cheeses.",
+      "image": "/images/four-cheese.jpg",
+      "basePrice": 12.49,
+      "available": true
+    }
+  ],
+  "inventory": [
+    {
+      "name": "Classic Base",
+      "category": "base",
+      "quantity": 100,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Thin Crust Base",
+      "category": "base",
+      "quantity": 100,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Thick Crust Base",
+      "category": "base",
+      "quantity": 80,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Whole Wheat Base",
+      "category": "base",
+      "quantity": 75,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Cheese Stuffed Base",
+      "category": "base",
+      "quantity": 60,
+      "lowStockThreshold": 15,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Tomato Sauce",
+      "category": "sauce",
+      "quantity": 100,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Spicy Tomato Sauce",
+      "category": "sauce",
+      "quantity": 80,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "BBQ Sauce",
+      "category": "sauce",
+      "quantity": 75,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Garlic Sauce",
+      "category": "sauce",
+      "quantity": 70,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Pesto Sauce",
+      "category": "sauce",
+      "quantity": 50,
+      "lowStockThreshold": 15,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Mozzarella",
+      "category": "cheese",
+      "quantity": 100,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Cheddar",
+      "category": "cheese",
+      "quantity": 75,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Parmesan",
+      "category": "cheese",
+      "quantity": 60,
+      "lowStockThreshold": 15,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Four Cheese Blend",
+      "category": "cheese",
+      "quantity": 60,
+      "lowStockThreshold": 15,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Mushrooms",
+      "category": "vegetable",
+      "quantity": 100,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Onions",
+      "category": "vegetable",
+      "quantity": 100,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Bell Peppers",
+      "category": "vegetable",
+      "quantity": 90,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Olives",
+      "category": "vegetable",
+      "quantity": 90,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Tomatoes",
+      "category": "vegetable",
+      "quantity": 90,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Corn",
+      "category": "vegetable",
+      "quantity": 80,
+      "lowStockThreshold": 20,
+      "unit": "units",
+      "active": true
+    },
+    {
+      "name": "Jalapeños",
+      "category": "vegetable",
+      "quantity": 60,
+      "lowStockThreshold": 15,
+      "unit": "units",
+      "active": true
+    }
+  ]
+}
